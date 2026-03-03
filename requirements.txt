@@ -1,5 +1,5 @@
 autogen-agentchat==0.2.40
-gradio==5.9.1 
+gradio==6.7.0 
 langchain==0.3.13
 langchain-community==0.3.13
 langchain-core==0.3.28
